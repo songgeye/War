@@ -1,11 +1,13 @@
 # frozen_string_literal: true
 
 class Card
+  # カードを初期化
   def initialize(suit, rank)
     @suit = suit
     @rank = rank
   end
 
+  # カードの強さを数値で返却
   def strength
     case rank
     when 0
@@ -15,8 +17,8 @@ class Card
     end
   end
 
+  # カードに変換
   def to_s
-    p [@suit, @rank]
     suit_name = case suit
     when "s" then "スペード"
                 when "d" then "ダイヤ"
